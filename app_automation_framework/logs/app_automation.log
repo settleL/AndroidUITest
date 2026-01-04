@@ -1,0 +1,469 @@
+2025-12-23 21:06:17 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:06:38 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:09:07 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:09:07 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:09:07 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:09:08 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:09:08 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:09:08 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:09:08 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:13:48 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:13:48 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:13:48 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:13:48 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:13:48 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:13:48 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:13:48 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:14:33 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:14:33 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:14:33 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:14:33 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:14:33 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:14:33 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:14:33 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:20:30 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:20:30 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:20:30 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:20:30 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:20:30 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723/wd/hub
+2025-12-23 21:20:30 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:20:30 | ERROR    | utils.logger:error:50 - 启动Appium驱动失败: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+2025-12-23 21:21:32 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:21:32 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:21:32 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:21:38 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:21:38 | INFO     | utils.logger:info:38 - 开始执行快速登录测试流程
+2025-12-23 21:21:49 | ERROR    | utils.logger:error:50 - 查找元素失败: ('accessibility id', '快速登入'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:21:49 | ERROR    | utils.logger:error:50 - 测试执行失败: 快速登录流程执行失败
+assert False
+2025-12-23 21:21:49 | ERROR    | utils.logger:error:50 - 截图失败: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:126)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:58)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:73)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:277)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:271)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:102)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:435)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:293)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:267)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:250)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:266)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1294)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:911)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:131)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:611)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:552)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:466)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:438)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:140)
+	at io.netty.util.concurrent.DefaultThreadFactory$DefaultRunnableDecorator.run(DefaultThreadFactory.java:144)
+	at java.lang.Thread.run(Thread.java:920)
+
+2025-12-23 21:21:49 | INFO     | utils.logger:info:38 - Appium驱动已退出
+2025-12-23 21:21:49 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:21:49 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:21:53 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:21:53 | INFO     | utils.logger:info:38 - 开始分步测试快速登录流程
+2025-12-23 21:22:04 | ERROR    | utils.logger:error:50 - 查找元素失败: ('accessibility id', '快速登入'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:22:04 | ERROR    | utils.logger:error:50 - 分步测试执行失败: 点击快速登入失败
+assert False
+ +  where False = <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x1021f4250>>()
+ +    where <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x1021f4250>> = <pages.login_page.LoginPage object at 0x1021f4250>.click_quick_login
+2025-12-23 21:22:04 | ERROR    | utils.logger:error:50 - 截图失败: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:126)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:58)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:73)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:277)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:271)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:102)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:435)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:293)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:267)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:250)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:266)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1294)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:911)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:131)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:611)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:552)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:466)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:438)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:140)
+	at io.netty.util.concurrent.DefaultThreadFactory$DefaultRunnableDecorator.run(DefaultThreadFactory.java:144)
+	at java.lang.Thread.run(Thread.java:920)
+
+2025-12-23 21:22:04 | INFO     | utils.logger:info:38 - Appium驱动已退出
+2025-12-23 21:22:20 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:22:20 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:22:20 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:22:23 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:22:23 | INFO     | utils.logger:info:38 - 开始执行快速登录测试流程
+2025-12-23 21:22:28 | INFO     | utils.logger:info:38 - 点击元素成功: ('accessibility id', '快速登入')
+2025-12-23 21:22:38 | ERROR    | utils.logger:error:50 - 查找元素失败: ('accessibility id', '同意並繼續'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:22:39 | ERROR    | utils.logger:error:50 - 测试执行失败: 快速登录流程执行失败
+assert False
+2025-12-23 21:22:39 | ERROR    | utils.logger:error:50 - 截图失败: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:126)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:58)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:73)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:277)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:271)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:102)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:435)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:293)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:267)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:250)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:266)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1294)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:911)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:131)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:611)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:552)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:466)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:438)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:140)
+	at io.netty.util.concurrent.DefaultThreadFactory$DefaultRunnableDecorator.run(DefaultThreadFactory.java:144)
+	at java.lang.Thread.run(Thread.java:920)
+
+2025-12-23 21:22:39 | INFO     | utils.logger:info:38 - Appium驱动已退出
+2025-12-23 21:22:39 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:22:39 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:22:43 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:22:43 | INFO     | utils.logger:info:38 - 开始分步测试快速登录流程
+2025-12-23 21:22:53 | ERROR    | utils.logger:error:50 - 查找元素失败: ('accessibility id', '快速登入'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:22:53 | ERROR    | utils.logger:error:50 - 分步测试执行失败: 点击快速登入失败
+assert False
+ +  where False = <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x102bdea00>>()
+ +    where <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x102bdea00>> = <pages.login_page.LoginPage object at 0x102bdea00>.click_quick_login
+2025-12-23 21:22:53 | ERROR    | utils.logger:error:50 - 截图失败: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:126)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:58)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:73)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:277)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:271)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:102)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:435)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:293)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:267)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:250)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:266)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1294)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:911)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:131)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:611)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:552)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:466)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:438)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:140)
+	at io.netty.util.concurrent.DefaultThreadFactory$DefaultRunnableDecorator.run(DefaultThreadFactory.java:144)
+	at java.lang.Thread.run(Thread.java:920)
+
+2025-12-23 21:22:54 | INFO     | utils.logger:info:38 - Appium驱动已退出
+2025-12-23 21:24:01 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:24:01 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:24:01 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:24:05 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:24:05 | INFO     | utils.logger:info:38 - 开始执行快速登录测试流程
+2025-12-23 21:24:06 | INFO     | utils.logger:info:38 - 点击元素成功: ('accessibility id', '快速登入')
+2025-12-23 21:24:17 | ERROR    | utils.logger:error:50 - 查找元素失败: ('accessibility id', '同意並繼續'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:24:17 | ERROR    | utils.logger:error:50 - 测试执行失败: 快速登录流程执行失败
+assert False
+2025-12-23 21:24:17 | ERROR    | utils.logger:error:50 - 截图失败: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:126)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:58)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:73)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:277)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:271)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:102)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:435)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:293)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:267)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:250)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:266)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1294)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:911)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:131)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:611)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:552)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:466)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:438)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:140)
+	at io.netty.util.concurrent.DefaultThreadFactory$DefaultRunnableDecorator.run(DefaultThreadFactory.java:144)
+	at java.lang.Thread.run(Thread.java:920)
+
+2025-12-23 21:24:17 | INFO     | utils.logger:info:38 - Appium驱动已退出
+2025-12-23 21:24:17 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:24:17 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:24:21 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:24:21 | INFO     | utils.logger:info:38 - 开始分步测试快速登录流程
+2025-12-23 21:24:32 | ERROR    | utils.logger:error:50 - 查找元素失败: ('accessibility id', '快速登入'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:24:32 | ERROR    | utils.logger:error:50 - 分步测试执行失败: 点击快速登入失败
+assert False
+ +  where False = <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x106ce1250>>()
+ +    where <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x106ce1250>> = <pages.login_page.LoginPage object at 0x106ce1250>.click_quick_login
+2025-12-23 21:24:32 | INFO     | utils.logger:info:38 - 截图成功: screenshots/quick_login_step_failure_20251223_212432.png
+2025-12-23 21:24:32 | INFO     | utils.logger:info:38 - Appium驱动已退出
+2025-12-23 21:25:24 | INFO     | utils.logger:info:38 - 配置文件加载成功: /Users/okiuy006/TestProject/GG33Test/app_automation_framework/config/config.yaml
+2025-12-23 21:25:24 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:25:24 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:25:28 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:25:28 | INFO     | utils.logger:info:38 - 开始执行快速登录测试流程
+2025-12-23 21:25:29 | INFO     | utils.logger:info:38 - 点击元素成功: ('accessibility id', '快速登入')
+2025-12-23 21:25:29 | INFO     | utils.logger:info:38 - 点击元素成功: ('accessibility id', '同意並繼續')
+2025-12-23 21:25:33 | INFO     | utils.logger:info:38 - 点击元素成功: ('-android uiautomator', 'new UiSelector().className("android.widget.ImageView").instance(0)')
+2025-12-23 21:25:33 | INFO     | utils.logger:info:38 - 点击元素成功: ('class name', 'android.widget.ImageView')
+2025-12-23 21:25:33 | INFO     | utils.logger:info:38 - 点击元素成功: ('class name', 'android.widget.ImageView')
+2025-12-23 21:25:33 | INFO     | utils.logger:info:38 - 点击元素成功: ('-android uiautomator', 'new UiSelector().className("android.widget.ImageView").instance(7)')
+2025-12-23 21:25:34 | INFO     | utils.logger:info:38 - 点击元素成功: ('-android uiautomator', 'new UiSelector().className("android.widget.ImageView").instance(8)')
+2025-12-23 21:25:39 | INFO     | utils.logger:info:38 - 点击元素成功: ('-android uiautomator', 'new UiSelector().className("android.widget.ImageView").instance(1)')
+2025-12-23 21:25:45 | INFO     | utils.logger:info:38 - 点击元素成功: ('-android uiautomator', 'new UiSelector().className("android.widget.ImageView").instance(1)')
+2025-12-23 21:25:45 | INFO     | utils.logger:info:38 - 点击元素成功: ('-android uiautomator', 'new UiSelector().className("android.widget.ImageView").instance(18)')
+2025-12-23 21:25:56 | ERROR    | utils.logger:error:50 - 查找元素失败: ('-android uiautomator', 'new UiSelector().className("android.widget.ImageView").instance(21)'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:25:56 | ERROR    | utils.logger:error:50 - 测试执行失败: 快速登录流程执行失败
+assert False
+2025-12-23 21:25:56 | ERROR    | utils.logger:error:50 - 截图失败: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:126)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:58)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:73)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:277)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:271)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:102)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:435)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:293)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:267)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:250)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:266)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1294)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:911)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:131)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:611)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:552)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:466)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:438)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:140)
+	at io.netty.util.concurrent.DefaultThreadFactory$DefaultRunnableDecorator.run(DefaultThreadFactory.java:144)
+	at java.lang.Thread.run(Thread.java:920)
+
+2025-12-23 21:25:56 | INFO     | utils.logger:info:38 - Appium驱动已退出
+2025-12-23 21:25:56 | INFO     | utils.logger:info:38 - 正在启动Appium驱动，URL: http://127.0.0.1:4723
+2025-12-23 21:25:56 | INFO     | utils.logger:info:38 - 设备配置: {'platformName': 'Android', 'deviceName': 'cebb66dc', 'automationName': 'UiAutomator2', 'noReset': False, 'fullReset': False}
+2025-12-23 21:25:59 | INFO     | utils.logger:info:38 - Appium驱动启动成功
+2025-12-23 21:25:59 | INFO     | utils.logger:info:38 - 开始分步测试快速登录流程
+2025-12-23 21:26:10 | ERROR    | utils.logger:error:50 - 查找元素失败: ('accessibility id', '快速登入'), 错误: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/okiuy006/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:87:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/okiuy006/.nvm/versions/node/v22.17.0/lib/node_modules/appium/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2025-12-23 21:26:10 | ERROR    | utils.logger:error:50 - 分步测试执行失败: 点击快速登入失败
+assert False
+ +  where False = <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x10471ba00>>()
+ +    where <bound method LoginPage.click_quick_login of <pages.login_page.LoginPage object at 0x10471ba00>> = <pages.login_page.LoginPage object at 0x10471ba00>.click_quick_login
+2025-12-23 21:26:10 | ERROR    | utils.logger:error:50 - 截图失败: Message: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+Stacktrace:
+io.appium.uiautomator2.common.exceptions.TakeScreenshotException: Failed to capture a screenshot. Does the current view have 'secure' flag set?
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeDeviceScreenshot(ScreenshotHelper.java:126)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:58)
+	at io.appium.uiautomator2.utils.ScreenshotHelper.takeScreenshot(ScreenshotHelper.java:73)
+	at io.appium.uiautomator2.handler.CaptureScreenshot.safeHandle(CaptureScreenshot.java:32)
+	at io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)
+	at io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:277)
+	at io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:271)
+	at io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:102)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:435)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:293)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:267)
+	at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:250)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:266)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:345)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1294)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:366)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:352)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:911)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:131)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:611)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:552)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:466)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:438)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:140)
+	at io.netty.util.concurrent.DefaultThreadFactory$DefaultRunnableDecorator.run(DefaultThreadFactory.java:144)
+	at java.lang.Thread.run(Thread.java:920)
+
+2025-12-23 21:26:10 | INFO     | utils.logger:info:38 - Appium驱动已退出

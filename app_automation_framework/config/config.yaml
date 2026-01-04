@@ -1,0 +1,30 @@
+# Appium配置
+device:
+  platformName: "Android"
+  # platformVersion: "11.0"
+  deviceName: "cebb66dc"
+  # appPackage: "com.example.app"
+  # appActivity: ".MainActivity"
+  automationName: "UiAutomator2"
+  noReset: false
+  fullReset: false
+
+# Appium服务器配置
+appium:
+  host: "127.0.0.1"
+  port: 4723
+  timeout: 60
+
+# 测试配置
+test:
+  implicit_wait: 10
+  explicit_wait: 30
+  screenshot_on_failure: true
+  screenshot_path: "screenshots/"
+
+# 日志配置
+log:
+  level: "INFO"
+  file_path: "logs/app_automation.log"
+  max_size: "10MB"
+  backup_count: 5
