@@ -1,4 +1,4 @@
-import pytest
+import unittest
 from appium.webdriver.common.appiumby import AppiumBy
 import sys
 import os
@@ -8,12 +8,21 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from pages.login_page import LoginPage
 from utils.logger import log
+from utils.driver_manager import driver_manager
 
 
-class TestQuickLogin:
+class TestQuickLogin(unittest.TestCase):
     """快速登录测试用例 - 使用Page Object模式"""
 
-    def test_quick_login_flow(self, setup_driver):
+    def setUp(self):
+        """测试前置：启动驱动"""
+        self.driver = driver_manager.start_driver()
+
+    def tearDown(self):
+        """测试后置：退出驱动"""
+        driver_manager.quit_driver()
+
+    def test_quick_login_flow(self):
         """测试快速登录完整流程"""
         # 创建登录页面对象
         login_page = LoginPage()
@@ -35,7 +44,7 @@ class TestQuickLogin:
             login_page.take_screenshot("quick_login_failure")
             raise
 
-    def test_quick_login_step_by_step(self, setup_driver):
+    def test_quick_login_step_by_step(self):
         """分步测试快速登录流程"""
         login_page = LoginPage()
 
@@ -111,4 +120,4 @@ class TestQuickLogin:
 
 
 if __name__ == "__main__":
-    pytest.main([__file__, "-v"])
+    unittest.main()
